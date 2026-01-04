@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Tactical Jacks UK | PVC Rubber Patches</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <h1>Tactical Jacks UK</h1>
+  <p>PVC Rubber Patches for Military & Police</p>
+  <a href="#products" class="btn">Shop Patches</a>
+</header>
+
+<section class="about">
+  <h2>Built for the Job</h2>
+  <p>
+    Tactical Jacks UK designs premium PVC rubber patches built to withstand
+    real-world use. Trusted by military, police, and tactical professionals.
+  </p>
+</section>
+
+<section id="products" class="products">
+  <h2>Featured Patches</h2>
+
+  <div class="product-card">
+    <img src="images/patch1.jpg" alt="PVC Patch">
+    <h3>Union Jack Tactical Patch</h3>
+    <p>Durable PVC rubber patch with hook backing.</p>
+    <span class="price">£9.99</span>
+    <a href="https://www.instagram.com/tactical_jacks_uk" target="_blank" class="btn small">
+      Order via Instagram
+    </a>
+  </div>
+
+</section>
+
+<section class="contact">
+  <h2>Contact & Orders</h2>
+  <p>
+    For bulk orders, custom designs, or unit patches, message us on Instagram.
+  </p>
+  <a href="https://www.instagram.com/tactical_jacks_uk" target="_blank" class="btn">
+    @tactical_jacks_uk
+  </a>
+</section>
+
+<footer>
+  <p>© 2026 Tactical Jacks UK. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
